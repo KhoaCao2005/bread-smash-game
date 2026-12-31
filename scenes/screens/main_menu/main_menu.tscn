@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://c435re354lh6t"]
+
+[ext_resource type="Script" uid="uid://hk71ijaby8ol" path="res://scenes/screens/main_menu/main_menu.gd" id="1_25jul"]
+[ext_resource type="PackedScene" uid="uid://dkycwv41c0qw4" path="res://scenes/ui/settings_panel.tscn" id="1_wf0jh"]
+[ext_resource type="PackedScene" uid="uid://bigyafvky48oe" path="res://scenes/ui/credits_panel.tscn" id="2_xf7w6"]
+
+[node name="MainMenu" type="Control" unique_id=233297661]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_25jul")
+
+[node name="BgFallback" type="ColorRect" parent="." unique_id=554694594]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.39215687, 0.48235294, 0.5254902, 1)
+
+[node name="Background" type="TextureRect" parent="." unique_id=736800943]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="CenterBox" type="VBoxContainer" parent="." unique_id=1768506267]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="CenterBox" unique_id=1755885068]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "BREAD SMASH"
+horizontal_alignment = 1
+
+[node name="PlayButton" type="Button" parent="CenterBox" unique_id=2124185769]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(96, 24)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Play"
+
+[node name="SettingButton" type="Button" parent="CenterBox" unique_id=614213490]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(96, 24)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Setting"
+
+[node name="CreditButton" type="Button" parent="." unique_id=147817357]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -56.0
+offset_top = -31.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "Credit"
+
+[node name="SettingsPanel" parent="." unique_id=398091533 instance=ExtResource("1_wf0jh")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+
+[node name="CreditsPanel" parent="." unique_id=57812300 instance=ExtResource("2_xf7w6")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1

@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://cwx55ioomfc0l"]
+
+[ext_resource type="PackedScene" uid="uid://b6b4fmuh81e3u" path="res://scenes/ui/end_game_panel.tscn" id="1_cplvf"]
+[ext_resource type="Script" uid="uid://detwu54inetbh" path="res://scenes/screens/game/game.gd" id="1_okj30"]
+
+[node name="Game" type="Node2D" unique_id=1977860511]
+script = ExtResource("1_okj30")
+
+[node name="BgFallback" type="ColorRect" parent="." unique_id=1378683162]
+offset_right = 480.0
+offset_bottom = 270.0
+color = Color(0.39215687, 0.48235294, 0.5254902, 1)
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=274749123]
+
+[node name="TempLabel" type="Label" parent="UI" unique_id=1299302665]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -24.5
+offset_right = 24.5
+offset_bottom = 23.0
+grow_horizontal = 2
+text = "Blabla"
+
+[node name="DebugRow" type="HBoxContainer" parent="UI" unique_id=1597383381]
+unique_name_in_owner = true
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="TestWinButton" type="Button" parent="UI/DebugRow" unique_id=334208082]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Test Win"
+
+[node name="TestLoseButton" type="Button" parent="UI/DebugRow" unique_id=1908576021]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Test Lose"
+
+[node name="EndGamePanel" parent="UI" unique_id=1345164873 instance=ExtResource("1_cplvf")]
+unique_name_in_owner = true
+visible = false

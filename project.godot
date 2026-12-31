@@ -11,8 +11,18 @@ config_version=5
 [application]
 
 config/name="BreadSmashGame"
+run/main_scene="uid://c435re354lh6t"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[audio]
+
+buses/default_bus_layout="uid://ngjg3yjg5fr4"
+
+[autoload]
+
+AudioManager="*uid://clouk032kinsu"
+GameManager="*uid://dya615eceyk0r"
 
 [display]
 
