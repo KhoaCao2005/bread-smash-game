@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="IngredientData" format=3 uid="uid://ctyawkxno41o"]
+
+[ext_resource type="Script" uid="uid://brs4o281r6vup" path="res://resources/ingredients/ingredient_data.gd" id="1_2i64p"]
+[ext_resource type="Texture2D" uid="uid://b3ttodsa81bm5" path="res://assets/sprites/ingredients/slowness_sauce.png" id="2_4ryk8"]
+
+[resource]
+script = ExtResource("1_2i64p")
+display_name = "Sauce Slow"
+kind = 5
+texture = ExtResource("2_4ryk8")
+fallback_color = Color(0.23137255, 0.7764706, 0.9411765, 1)
+hitbox_size = Vector2(14, 18)
+score_value = 15
+trash_on_miss = 0
+fall_speed = 105.0
+metadata/_custom_type_script = "uid://brs4o281r6vup"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="IngredientData" format=3 uid="uid://j8tg1wxn5s03"]
+
+[ext_resource type="Script" uid="uid://brs4o281r6vup" path="res://resources/ingredients/ingredient_data.gd" id="1_5blp5"]
+[ext_resource type="Texture2D" uid="uid://dejip7v2s3yaq" path="res://assets/sprites/ingredients/chilli.png" id="2_yed7i"]
+
+[resource]
+script = ExtResource("1_5blp5")
+display_name = "Chilli"
+kind = 2
+texture = ExtResource("2_yed7i")
+fallback_color = Color(0.9098039, 0.18039216, 0.14509805, 1)
+hitbox_size = Vector2(16, 18)
+score_value = 0
+trash_on_miss = 0
+fall_speed = 72.0
+metadata/_custom_type_script = "uid://brs4o281r6vup"

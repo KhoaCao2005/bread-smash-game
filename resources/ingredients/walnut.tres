@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="IngredientData" format=3 uid="uid://cf8k7rgq6kn4l"]
+
+[ext_resource type="Script" uid="uid://brs4o281r6vup" path="res://resources/ingredients/ingredient_data.gd" id="1_teixc"]
+[ext_resource type="Texture2D" uid="uid://ogbhb57ff6ef" path="res://assets/sprites/ingredients/wallnut.png" id="2_lptp8"]
+
+[resource]
+script = ExtResource("1_teixc")
+display_name = "Walnut"
+kind = 3
+texture = ExtResource("2_lptp8")
+fallback_color = Color(0.5411765, 0.41568628, 0.3254902, 1)
+hitbox_size = Vector2(18, 18)
+score_value = 30
+fall_speed = 52.0
+requires_charge = true
+metadata/_custom_type_script = "uid://brs4o281r6vup"

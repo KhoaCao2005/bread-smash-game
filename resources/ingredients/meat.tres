@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="IngredientData" format=3 uid="uid://b401r88g7aq0s"]
+
+[ext_resource type="Script" uid="uid://brs4o281r6vup" path="res://resources/ingredients/ingredient_data.gd" id="1_mclbn"]
+[ext_resource type="Texture2D" uid="uid://btonrpeduxdgk" path="res://assets/sprites/ingredients/meat.png" id="2_tv1ci"]
+
+[resource]
+script = ExtResource("1_mclbn")
+display_name = "Meat"
+texture = ExtResource("2_tv1ci")
+fallback_color = Color(0.7882353, 0.30588236, 0.30588236, 1)
+metadata/_custom_type_script = "uid://brs4o281r6vup"

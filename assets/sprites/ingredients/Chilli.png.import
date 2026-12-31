@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dejip7v2s3yaq"
-path="res://.godot/imported/Chilli.png-62b0132bbf0ca244c49f7176c296e0a4.ctex"
+path="res://.godot/imported/chilli.png-16d107d4be9092dc0da7a26c7a26b747.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/ingredients/Chilli.png"
-dest_files=["res://.godot/imported/Chilli.png-62b0132bbf0ca244c49f7176c296e0a4.ctex"]
+source_file="res://assets/sprites/ingredients/chilli.png"
+dest_files=["res://.godot/imported/chilli.png-16d107d4be9092dc0da7a26c7a26b747.ctex"]
 
 [params]
 

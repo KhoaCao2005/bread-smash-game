@@ -2,6 +2,18 @@
 
 [ext_resource type="PackedScene" uid="uid://b6b4fmuh81e3u" path="res://scenes/ui/end_game_panel.tscn" id="1_cplvf"]
 [ext_resource type="Script" uid="uid://detwu54inetbh" path="res://scenes/screens/game/game.gd" id="1_okj30"]
+[ext_resource type="PackedScene" uid="uid://c8m5kfsoc3pyp" path="res://scenes/entities/player/bread_player.tscn" id="2_0j7s4"]
+[ext_resource type="Script" uid="uid://b78nqwhrmw6nr" path="res://scenes/screens/game/ingredient_spawner.gd" id="3_gyque"]
+[ext_resource type="PackedScene" uid="uid://heax1xnx82rh" path="res://scenes/ui/hud.tscn" id="4_2tqw5"]
+[ext_resource type="PackedScene" uid="uid://dukb707we2g4f" path="res://scenes/entities/ingredients/ingredient_base.tscn" id="4_ndvsh"]
+[ext_resource type="Script" uid="uid://brs4o281r6vup" path="res://resources/ingredients/ingredient_data.gd" id="5_aydi6"]
+[ext_resource type="Resource" uid="uid://b401r88g7aq0s" path="res://resources/ingredients/meat.tres" id="6_mf4pi"]
+[ext_resource type="Resource" uid="uid://bffpk7s55xqu1" path="res://resources/ingredients/cheese.tres" id="7_655wk"]
+[ext_resource type="Resource" uid="uid://j8tg1wxn5s03" path="res://resources/ingredients/chilli.tres" id="8_o1mhp"]
+[ext_resource type="Resource" uid="uid://cf8k7rgq6kn4l" path="res://resources/ingredients/walnut.tres" id="9_gng3y"]
+[ext_resource type="Resource" uid="uid://dv1byv1ewlydx" path="res://resources/ingredients/shrimp.tres" id="10_sdd8h"]
+[ext_resource type="Resource" uid="uid://ctyawkxno41o" path="res://resources/ingredients/sauce_slow.tres" id="11_q0quf"]
+[ext_resource type="Resource" uid="uid://bswoyqlqhfmq" path="res://resources/ingredients/sauce_clean.tres" id="12_ua4xo"]
 
 [node name="Game" type="Node2D" unique_id=1977860511]
 script = ExtResource("1_okj30")
@@ -11,42 +23,31 @@ offset_right = 480.0
 offset_bottom = 270.0
 color = Color(0.39215687, 0.48235294, 0.5254902, 1)
 
+[node name="MissLine" type="ColorRect" parent="." unique_id=318427178]
+offset_top = 266.0
+offset_right = 480.0
+offset_bottom = 270.0
+mouse_filter = 2
+color = Color(0.23137255, 0.12941177, 0.078431375, 1)
+
+[node name="Ingredients" type="Node2D" parent="." unique_id=1476331604]
+unique_name_in_owner = true
+
+[node name="BreadPlayer" parent="." unique_id=1633345658 instance=ExtResource("2_0j7s4")]
+unique_name_in_owner = true
+position = Vector2(240, 185)
+
+[node name="Spawner" type="Node" parent="." unique_id=472939309 node_paths=PackedStringArray("target_container")]
+unique_name_in_owner = true
+script = ExtResource("3_gyque")
+ingredient_scene = ExtResource("4_ndvsh")
+ingredient_pool = Array[ExtResource("5_aydi6")]([ExtResource("6_mf4pi"), ExtResource("7_655wk"), ExtResource("8_o1mhp"), ExtResource("9_gng3y"), ExtResource("10_sdd8h"), ExtResource("11_q0quf"), ExtResource("12_ua4xo")])
+target_container = NodePath("../Ingredients")
+
 [node name="UI" type="CanvasLayer" parent="." unique_id=274749123]
 
-[node name="TempLabel" type="Label" parent="UI" unique_id=1299302665]
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -24.5
-offset_right = 24.5
-offset_bottom = 23.0
-grow_horizontal = 2
-text = "Blabla"
-
-[node name="DebugRow" type="HBoxContainer" parent="UI" unique_id=1597383381]
+[node name="HUD" parent="UI" unique_id=1492489641 instance=ExtResource("4_2tqw5")]
 unique_name_in_owner = true
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/separation = 10
-
-[node name="TestWinButton" type="Button" parent="UI/DebugRow" unique_id=334208082]
-unique_name_in_owner = true
-layout_mode = 2
-text = "Test Win"
-
-[node name="TestLoseButton" type="Button" parent="UI/DebugRow" unique_id=1908576021]
-unique_name_in_owner = true
-layout_mode = 2
-text = "Test Lose"
 
 [node name="EndGamePanel" parent="UI" unique_id=1345164873 instance=ExtResource("1_cplvf")]
 unique_name_in_owner = true

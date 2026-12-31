@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dukb707we2g4f"]
+
+[ext_resource type="Script" uid="uid://bhbd2nq0abco6" path="res://scenes/entities/ingredients/ingredient_base.gd" id="1_28g4f"]
+
+[node name="IngredientBase" type="Area2D" unique_id=434644036]
+monitoring = false
+script = ExtResource("1_28g4f")
+
+[node name="Placeholder" type="ColorRect" parent="." unique_id=345996119]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1586457398]
+unique_name_in_owner = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=674006370]
+unique_name_in_owner = true

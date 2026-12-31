@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="IngredientData" format=3 uid="uid://bffpk7s55xqu1"]
+
+[ext_resource type="Script" uid="uid://brs4o281r6vup" path="res://resources/ingredients/ingredient_data.gd" id="1_u0gnr"]
+[ext_resource type="Texture2D" uid="uid://drl1catw2tr18" path="res://assets/sprites/ingredients/cheese.png" id="2_7untq"]
+
+[resource]
+script = ExtResource("1_u0gnr")
+display_name = "Cheese"
+kind = 1
+texture = ExtResource("2_7untq")
+fallback_color = Color(0.96862745, 0.7882353, 0.19607843, 1)
+metadata/_custom_type_script = "uid://brs4o281r6vup"

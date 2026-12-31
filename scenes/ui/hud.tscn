@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://heax1xnx82rh"]
+
+[ext_resource type="Script" uid="uid://blv3qu3xjsvvf" path="res://scenes/ui/hud.gd" id="1_0mwgc"]
+
+[node name="Hud" type="Control" unique_id=1492489641]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_0mwgc")
+
+[node name="TopLeft" type="VBoxContainer" parent="." unique_id=1559073225]
+layout_mode = 1
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 46.0
+offset_bottom = 46.0
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="ScoreLabel" type="Label" parent="TopLeft" unique_id=955205332]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Score: 0"
+
+[node name="ComboLabel" type="Label" parent="TopLeft" unique_id=1822856305]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "x1"
+
+[node name="TopRight" type="VBoxContainer" parent="." unique_id=361942022]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -96.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = 40.0
+grow_horizontal = 0
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="TimerLabel" type="Label" parent="TopRight" unique_id=1424081219]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "60"
+horizontal_alignment = 2
+
+[node name="SlowLabel" type="Label" parent="TopRight" unique_id=786119194]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "SLOW"
+horizontal_alignment = 2
+
+[node name="TrashBox" type="HBoxContainer" parent="." unique_id=1386810624]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = -24.0
+offset_right = 146.0
+offset_bottom = -8.0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="TrashName" type="Label" parent="TrashBox" unique_id=1800874704]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "TRASH"
+
+[node name="TrashBar" type="ProgressBar" parent="TrashBox" unique_id=335511613]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 10)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+max_value = 10.0
+step = 1.0
+show_percentage = false
+
+[node name="TrashLabel" type="Label" parent="TrashBox" unique_id=1216404516]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "0/10"
+
+[node name="ReadyLabel" type="Label" parent="." unique_id=1311994294]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 110.0
+offset_bottom = 140.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
+vertical_alignment = 1

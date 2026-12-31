@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="IngredientData" format=3 uid="uid://dv1byv1ewlydx"]
+
+[ext_resource type="Script" uid="uid://brs4o281r6vup" path="res://resources/ingredients/ingredient_data.gd" id="1_its21"]
+[ext_resource type="Texture2D" uid="uid://bvn2dek323ovg" path="res://assets/sprites/ingredients/shrimp.png" id="2_olta1"]
+
+[resource]
+script = ExtResource("1_its21")
+display_name = "Shrimp"
+kind = 4
+texture = ExtResource("2_olta1")
+fallback_color = Color(1, 0.49411765, 0.30980393, 1)
+hitbox_size = Vector2(20, 16)
+score_value = 25
+fall_speed = 60.0
+metadata/_custom_type_script = "uid://brs4o281r6vup"
