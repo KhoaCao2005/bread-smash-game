@@ -52,7 +52,14 @@ horizontal_alignment = 1
 custom_minimum_size = Vector2(220, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 16
-text = "blabla"
+text = "Bread Smash - Garbage Jam #9
+Code & Pixel Art: KhoaCao2005
+Engine & Tools: Godot 4.7.2, Aseprite
+BGM: \"Connected\" - Abstraction
+SFX: 8-bit/16-bit SFX Pack - JDWasabi
+Font: m5x7 - Daniel Linssen
+Intro S1-S2: Edited online images
+Intro S3: Original game assets"
 autowrap_mode = 2
 
 [node name="CloseButton" type="Button" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=974012998]
