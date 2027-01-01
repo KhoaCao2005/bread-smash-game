@@ -47,7 +47,7 @@ theme_override_constants/separation = 6
 [node name="ResultLabel" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1728597843]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_font_sizes/font_size = 18
+theme_override_font_sizes/font_size = 32
 text = "You Win!"
 horizontal_alignment = 1
 

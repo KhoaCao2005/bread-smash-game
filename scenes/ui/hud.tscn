@@ -24,13 +24,13 @@ theme_override_constants/separation = 2
 [node name="ScoreLabel" type="Label" parent="TopLeft" unique_id=955205332]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_font_sizes/font_size = 10
+theme_override_font_sizes/font_size = 16
 text = "Score: 0"
 
 [node name="ComboLabel" type="Label" parent="TopLeft" unique_id=1822856305]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_font_sizes/font_size = 10
+theme_override_font_sizes/font_size = 16
 text = "x1"
 
 [node name="TopRight" type="VBoxContainer" parent="." unique_id=361942022]
@@ -49,7 +49,7 @@ theme_override_constants/separation = 2
 [node name="TimerLabel" type="Label" parent="TopRight" unique_id=1424081219]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_font_sizes/font_size = 12
+theme_override_font_sizes/font_size = 16
 text = "60"
 horizontal_alignment = 2
 
@@ -57,7 +57,7 @@ horizontal_alignment = 2
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
-theme_override_font_sizes/font_size = 9
+theme_override_font_sizes/font_size = 16
 text = "SLOW"
 horizontal_alignment = 2
 
@@ -76,7 +76,7 @@ theme_override_constants/separation = 4
 
 [node name="TrashName" type="Label" parent="TrashBox" unique_id=1800874704]
 layout_mode = 2
-theme_override_font_sizes/font_size = 9
+theme_override_font_sizes/font_size = 16
 text = "TRASH"
 
 [node name="TrashBar" type="ProgressBar" parent="TrashBox" unique_id=335511613]
@@ -92,7 +92,7 @@ show_percentage = false
 [node name="TrashLabel" type="Label" parent="TrashBox" unique_id=1216404516]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_font_sizes/font_size = 9
+theme_override_font_sizes/font_size = 16
 text = "0/10"
 
 [node name="ReadyLabel" type="Label" parent="." unique_id=1311994294]
@@ -104,6 +104,6 @@ anchor_right = 1.0
 offset_top = 110.0
 offset_bottom = 140.0
 grow_horizontal = 2
-theme_override_font_sizes/font_size = 16
+theme_override_font_sizes/font_size = 32
 horizontal_alignment = 1
 vertical_alignment = 1

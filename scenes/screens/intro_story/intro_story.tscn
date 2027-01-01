@@ -59,7 +59,7 @@ unique_name_in_owner = true
 custom_minimum_size = Vector2(1, 0)
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_font_sizes/font_size = 11
+theme_override_font_sizes/font_size = 16
 autowrap_mode = 2
 
 [node name="ButtonRow" type="HBoxContainer" parent="DialogueBox/MarginContainer/VBoxContainer" unique_id=1202544940]

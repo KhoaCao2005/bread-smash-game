@@ -3,7 +3,9 @@
 [ext_resource type="PackedScene" uid="uid://b6b4fmuh81e3u" path="res://scenes/ui/end_game_panel.tscn" id="1_cplvf"]
 [ext_resource type="Script" uid="uid://detwu54inetbh" path="res://scenes/screens/game/game.gd" id="1_okj30"]
 [ext_resource type="PackedScene" uid="uid://c8m5kfsoc3pyp" path="res://scenes/entities/player/bread_player.tscn" id="2_0j7s4"]
+[ext_resource type="PackedScene" uid="uid://dtf52trq54enc" path="res://scenes/effects/score_popup.tscn" id="2_655wk"]
 [ext_resource type="Script" uid="uid://b78nqwhrmw6nr" path="res://scenes/screens/game/ingredient_spawner.gd" id="3_gyque"]
+[ext_resource type="PackedScene" uid="uid://ufo0qv0w3ott" path="res://scenes/effects/squish_particles.tscn" id="3_o1mhp"]
 [ext_resource type="PackedScene" uid="uid://heax1xnx82rh" path="res://scenes/ui/hud.tscn" id="4_2tqw5"]
 [ext_resource type="PackedScene" uid="uid://dukb707we2g4f" path="res://scenes/entities/ingredients/ingredient_base.tscn" id="4_ndvsh"]
 [ext_resource type="Script" uid="uid://brs4o281r6vup" path="res://resources/ingredients/ingredient_data.gd" id="5_aydi6"]
@@ -17,6 +19,8 @@
 
 [node name="Game" type="Node2D" unique_id=1977860511]
 script = ExtResource("1_okj30")
+score_popup_scene = ExtResource("2_655wk")
+squish_particles_scene = ExtResource("3_o1mhp")
 
 [node name="BgFallback" type="ColorRect" parent="." unique_id=1378683162]
 offset_right = 480.0
@@ -37,6 +41,9 @@ unique_name_in_owner = true
 unique_name_in_owner = true
 position = Vector2(240, 185)
 
+[node name="Effects" type="Node2D" parent="." unique_id=1649039317]
+unique_name_in_owner = true
+
 [node name="Spawner" type="Node" parent="." unique_id=472939309 node_paths=PackedStringArray("target_container")]
 unique_name_in_owner = true
 script = ExtResource("3_gyque")
@@ -52,3 +59,7 @@ unique_name_in_owner = true
 [node name="EndGamePanel" parent="UI" unique_id=1345164873 instance=ExtResource("1_cplvf")]
 unique_name_in_owner = true
 visible = false
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=779849749]
+unique_name_in_owner = true
+anchor_mode = 0

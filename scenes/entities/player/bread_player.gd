@@ -41,9 +41,15 @@ func set_active(enabled: bool) -> void:
 	if not enabled:
 		_kill_tween()
 		state = State.IDLE
+		_charge_time = 0.0
+		_is_charge_ready = false
 		modulate = Color.WHITE
+		left_slice.position = Vector2(-open_half_gap, 0.0)
+		right_slice.position = Vector2(open_half_gap, 0.0)
 		left_slice.scale = Vector2.ONE
 		right_slice.scale = Vector2.ONE
+		left_slice.rotation = 0.0
+		right_slice.rotation = 0.0
 
 
 func trigger_stun(duration: float, flash_color: Color = Color(1.0, 0.45, 0.45)) -> void:
@@ -57,6 +63,8 @@ func trigger_stun(duration: float, flash_color: Color = Color(1.0, 0.45, 0.45)) 
 	_tween.tween_property(right_slice, "position", Vector2(open_half_gap + 6.0, 0.0), 0.08)
 	_tween.tween_property(left_slice, "scale", Vector2.ONE, 0.10)
 	_tween.tween_property(right_slice, "scale", Vector2.ONE, 0.10)
+	_tween.tween_property(left_slice, "rotation", 0.0, 0.08)
+	_tween.tween_property(right_slice, "rotation", 0.0, 0.08)
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -85,6 +93,9 @@ func _process(delta: float) -> void:
 	position += dir * speed * delta
 	position.x = clampf(position.x, clamp_min.x, clamp_max.x)
 	position.y = clampf(position.y, clamp_min.y, clamp_max.y)
+	var target_tilt := dir.x * deg_to_rad(5.0)
+	left_slice.rotation = lerpf(left_slice.rotation, target_tilt, minf(delta * 14.0, 1.0))
+	right_slice.rotation = lerpf(right_slice.rotation, target_tilt, minf(delta * 14.0, 1.0))
 
 	if state == State.CHARGING:
 		if not _is_action_held():
@@ -97,7 +108,9 @@ func _process(delta: float) -> void:
 		var shake_y := 0.0
 
 		if _charge_time >= charge_threshold:
-			_is_charge_ready = true
+			if not _is_charge_ready:
+				_is_charge_ready = true
+				AudioManager.play_sfx_id(&"charge_ready", 1.0, 1.0)
 			modulate = Color(1.2, 1.15, 0.85)
 			shake_y = randf_range(-1.0, 1.0)
 		else:
@@ -126,6 +139,7 @@ func _release_slam() -> void:
 	_tween.tween_property(left_slice, "position", Vector2.ZERO, slam_duration)
 	_tween.tween_property(right_slice, "position", Vector2.ZERO, slam_duration)
 	_tween.chain().tween_callback(func() -> void:
+		AudioManager.play_sfx_id(&"slam_charge" if charged else &"slam_normal")
 		left_slice.scale = Vector2(0.85, 1.15)
 		right_slice.scale = Vector2(0.85, 1.15)
 		slam_impacted.emit(squish_zone.get_overlapping_areas(), charged)

@@ -32,6 +32,11 @@ window/size/window_width_override=960
 window/size/window_height_override=540
 window/stretch/mode="viewport"
 
+[gui]
+
+theme/custom="uid://prdim5krmad3"
+theme/custom_font="uid://dwdamjy3nr3ro"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

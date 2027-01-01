@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dtf52trq54enc"]
+
+[ext_resource type="Script" uid="uid://n55h7730ddxm" path="res://scenes/effects/score_popup.gd" id="1_r7e0j"]
+
+[node name="ScorePopup" type="Node2D" unique_id=1732998959]
+script = ExtResource("1_r7e0j")
+
+[node name="Label" type="Label" parent="." unique_id=2079453161]
+unique_name_in_owner = true
+offset_left = -50.0
+offset_top = -10.0
+offset_right = 50.0
+offset_bottom = 13.0
+theme_override_colors/font_outline_color = Color(0.23137255, 0.12941177, 0.078431375, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
+vertical_alignment = 1
