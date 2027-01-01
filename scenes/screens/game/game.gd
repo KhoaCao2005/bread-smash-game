@@ -1,6 +1,6 @@
 extends Node2D
 
-const POPUP_FONT_SIZE: int = 16 # Đổi thành 8 nếu dùng Press Start 2P
+const POPUP_FONT_SIZE: int = 16
 
 @export var score_popup_scene: PackedScene
 @export var squish_particles_scene: PackedScene

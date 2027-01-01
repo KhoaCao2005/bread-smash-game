@@ -93,12 +93,10 @@ func _process(delta: float) -> void:
 			_zigzag_timer = data.zigzag_interval
 			_apply_shrimp_tilt()
 
-	# Rơi/bị đẩy ra ngoài 2 biên trái/phải: despawn để tối ưu, KHÔNG tính Trash
 	if global_position.x < -side_despawn_margin or global_position.x > screen_width + side_despawn_margin:
 		_despawn_silently()
 		return
 
-	# Rơi khuất khỏi mép dưới màn hình: despawn và chỉ cộng Trash nếu vẫn nằm trong bề ngang màn hình
 	if global_position.y - _half_size.y >= screen_height:
 		var fell_inside_screen := global_position.x >= 0.0 and global_position.x <= screen_width
 		_is_resolved = true

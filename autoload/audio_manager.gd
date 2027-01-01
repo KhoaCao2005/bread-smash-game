@@ -46,7 +46,7 @@ func _ready() -> void:
 
 
 func _input(event: InputEvent) -> void:
-	# Dự phòng cho bản HTML5/WebGL: trình duyệt thường chặn phát nhạc trước tương tác đầu tiên
+	# Dự phòng cho bản HTML5/WebGL
 	if _default_bgm == null or _bgm_player.playing:
 		return
 	if (event is InputEventMouseButton and event.pressed) or (event is InputEventKey and event.pressed):
@@ -116,7 +116,6 @@ func play_sfx_id(
 ) -> void:
 	var stream: AudioStream = _sfx_cache.get(id)
 	if stream == null:
-		# Fallback thông minh khi chưa làm đủ file tùy chọn
 		match id:
 			&"slam_charge":
 				stream = _sfx_cache.get(&"slam_normal")

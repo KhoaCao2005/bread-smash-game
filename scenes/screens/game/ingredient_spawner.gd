@@ -23,7 +23,6 @@ signal ingredient_spawned(ingredient: Area2D)
 @export var spawn_y: float = -18.0
 
 @export_group("Spawn Rates")
-# Chỉnh tỷ lệ rơi tại đây hoặc trên Inspector (tự chuẩn hóa, không bắt buộc tổng = 100)
 @export var rate_meat: float = 28.0
 @export var rate_cheese: float = 28.0
 @export var rate_chilli: float = 12.0
@@ -93,7 +92,7 @@ func _spawn_one() -> void:
 	item.screen_height = screen_height
 	item.play_x_min = spawn_x_min
 	item.play_x_max = spawn_x_max
-	target_container.add_child(item) # Add trước để @onready sẵn sàng rồi mới gọi setup
+	target_container.add_child(item)
 	item.setup(data, pos, speed_scale)
 	item.set_slow_multiplier(_slow_multiplier)
 	ingredient_spawned.emit(item)

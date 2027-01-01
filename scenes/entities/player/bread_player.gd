@@ -143,7 +143,6 @@ func _release_slam() -> void:
 		left_slice.scale = Vector2(0.85, 1.15)
 		right_slice.scale = Vector2(0.85, 1.15)
 		slam_impacted.emit(squish_zone.get_overlapping_areas(), charged)
-		# Nếu game.gd không chuyển sang STUNNED (hoặc khi test riêng scene này), tự mở bánh ra lại
 		if state == State.SLAMMING:
 			_recover()
 	)

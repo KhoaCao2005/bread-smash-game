@@ -1,6 +1,29 @@
 [gd_scene format=3 uid="uid://dqi4g1ijt053s"]
 
 [ext_resource type="Script" uid="uid://c7ovxf5yh6x82" path="res://scenes/screens/intro_story/intro_story.gd" id="1_ft6il"]
+[ext_resource type="Texture2D" uid="uid://cf37lisij8jgu" path="res://assets/backgrounds/kitchen_tile.png" id="2_e2c5v"]
+[ext_resource type="Script" uid="uid://bps3tpqfj4mlf" path="res://scenes/screens/intro_story/intro_slide.gd" id="2_hgurl"]
+[ext_resource type="Texture2D" uid="uid://dfjd5bwlgpyhj" path="res://assets/story/slide_01_empty_fridge.png" id="3_hv5g6"]
+[ext_resource type="Texture2D" uid="uid://bvj1wv0tx2ydg" path="res://assets/story/slide_02_angel_bread.png" id="4_ukrfe"]
+[ext_resource type="Texture2D" uid="uid://37qm5sx2e87k" path="res://assets/story/slide_03_feast_rain.png" id="5_k6pxv"]
+
+[sub_resource type="Resource" id="Resource_yqtns"]
+script = ExtResource("2_hgurl")
+image = ExtResource("3_hv5g6")
+lines = Array[String](["End of the month. Wallet: $0.02.", "\"I'm starving right now!\"", "The fridge is empty... Suddenly, a golden light fills the kitchen!"])
+metadata/_custom_type_script = "uid://bps3tpqfj4mlf"
+
+[sub_resource type="Resource" id="Resource_ukrfe"]
+script = ExtResource("2_hgurl")
+image = ExtResource("4_ukrfe")
+lines = Array[String](["An angel descends with two sacred slices of bread.", "\"Fear not, hungry student. Help is here!\""])
+metadata/_custom_type_script = "uid://bps3tpqfj4mlf"
+
+[sub_resource type="Resource" id="Resource_k6pxv"]
+script = ExtResource("2_hgurl")
+image = ExtResource("5_k6pxv")
+lines = Array[String](["\"Catch the falling feast before it hits the floor!\"", "WASD/Arrows to move. Tap Space to smash, Hold Space for walnuts and watch out for chilly!"])
+metadata/_custom_type_script = "uid://bps3tpqfj4mlf"
 
 [node name="IntroStory" type="Control" unique_id=171978395]
 layout_mode = 3
@@ -10,6 +33,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ft6il")
+slides = Array[ExtResource("2_hgurl")]([SubResource("Resource_yqtns"), SubResource("Resource_ukrfe"), SubResource("Resource_k6pxv")])
 
 [node name="BgFallback" type="ColorRect" parent="." unique_id=1017543238]
 layout_mode = 1
@@ -19,6 +43,20 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.16862746, 0.14117648, 0.15686275, 1)
+
+[node name="TileBG" type="TextureRect" parent="." unique_id=183099030]
+self_modulate = Color(0.4392157, 0.4862745, 0.5254902, 1)
+texture_repeat = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_e2c5v")
+expand_mode = 1
+stretch_mode = 1
 
 [node name="StoryImage" type="TextureRect" parent="." unique_id=1913527866]
 unique_name_in_owner = true
