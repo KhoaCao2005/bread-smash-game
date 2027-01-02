@@ -4,7 +4,7 @@ Created for **Garbage Jam #9**.
 No Generative AI was used to generate the game's code, art, or audio assets.
 
 ## Development & Original Art
-- **Code, Design & Original Pixel Art:** KhoaCao2005 — https://github.com/KhoaCao2005/bread-smash-game
+- **Code, Design & Original Pixel Art:** GODCK — https://github.com/KhoaCao2005/bread-smash-game
   - Includes `kitchen_tile.png`, `bread_slice.png`, ingredient sprites, UI theme, and Intro Slide 3 (`slide_03_feast_rain.png`).
 
 ## Audio
