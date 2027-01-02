@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://ufo0qv0w3ott" path="res://scenes/effects/squish_particles.tscn" id="3_o1mhp"]
 [ext_resource type="PackedScene" uid="uid://heax1xnx82rh" path="res://scenes/ui/hud.tscn" id="4_2tqw5"]
 [ext_resource type="PackedScene" uid="uid://dukb707we2g4f" path="res://scenes/entities/ingredients/ingredient_base.tscn" id="4_ndvsh"]
+[ext_resource type="Texture2D" uid="uid://cf37lisij8jgu" path="res://assets/backgrounds/kitchen_tile.png" id="4_o1mhp"]
 [ext_resource type="Script" uid="uid://brs4o281r6vup" path="res://resources/ingredients/ingredient_data.gd" id="5_aydi6"]
 [ext_resource type="Resource" uid="uid://b401r88g7aq0s" path="res://resources/ingredients/meat.tres" id="6_mf4pi"]
 [ext_resource type="Resource" uid="uid://bffpk7s55xqu1" path="res://resources/ingredients/cheese.tres" id="7_655wk"]
@@ -23,9 +24,23 @@ score_popup_scene = ExtResource("2_655wk")
 squish_particles_scene = ExtResource("3_o1mhp")
 
 [node name="BgFallback" type="ColorRect" parent="." unique_id=1378683162]
-offset_right = 480.0
-offset_bottom = 270.0
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 488.0
+offset_bottom = 278.0
 color = Color(0.39215687, 0.48235294, 0.5254902, 1)
+
+[node name="Background" type="TextureRect" parent="BgFallback" unique_id=578093420]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_o1mhp")
+expand_mode = 1
+stretch_mode = 1
 
 [node name="MissLine" type="ColorRect" parent="." unique_id=318427178]
 offset_top = 266.0
